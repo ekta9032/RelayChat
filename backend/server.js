@@ -44,6 +44,10 @@ const io = new Server(server, {
 // sockets without needing direct access to handlers.js's internal state
 app.set("io", io);
 
+app.get("/health", (req, res) => {
+  res.status(200).json({ status: "ok" });
+});
+
 app.use("/auth", authRoutes);
 app.use("/contacts", contactRoutes);
 app.use("/messages", messageRoutes);
