@@ -58,7 +58,7 @@ function HomePage() {
 
         {/* HEADER */}
         <div className="home-header">
-          <h2>NexTalk</h2>
+          <h2>RelayChat</h2>
           <div className="header-actions">
             <span className="current-user">👤 {currentUser}</span>
             <button className="logout-btn" onClick={handleLogout}>Logout</button>
